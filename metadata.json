@@ -1,0 +1,6 @@
+{
+  "name": "Saint-Gobain Data Normalizer & ETL Studio",
+  "description": "Limpeza estrutural automatizada, normalização compatível com pandas para CSV/XLSX do Google Drive e integração com o pipeline financeiro da Saint-Gobain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
